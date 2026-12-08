@@ -178,7 +178,7 @@ $dolibarr_modules_numerotation = array(
 	array('number' => '4462745',		'name' => 'autonotes',								'description'  => 		'Ajoute une note publique automatiquement'),
 	array('number' => '4462746',		'name' => 'ofplus',									'description'  => 		'Ajoute des éléments pour faciliter les OF (cvm plesnois)'),
 	array('number' => '4462746',		'name' => 'monday',									'description'  => 		'Synchronisation entre monday et les projets dolibarr pour STV PPV'),
-	array('number' => '4462748',		'name' => 'kopia',									'description'  => 		'Récupère les notifications webhook envoyées par Kopia'),
+	array('number' => '4462748',		'name' => 'kopia',									'description'  => 		'Récupère les notifications webhook envoyées par Kopia (remplacé par supersauvegarde 4462779)'),
 	array('number' => '4462749',		'name' => 'dolitour',								'description'  => 		'Prise en main rapide de dolibarr pour les utilisateurs'),
 	
 	array('number' => '4462750',		'name' => 'backup_supervise',						'description'  => 		'Suivi du stockage S3 et facturation'),
@@ -213,6 +213,7 @@ $dolibarr_modules_numerotation = array(
 	array('number' => '4462776',		'name' => 'spigao',								'description'  => 		'Interface avec Spigao (Intescia Insight API) : liste des affaires suivies, puis import des DCI (DPGF/DQE) en devis'),
 	array('number' => '4462777',		'name' => 'structures',								'description'  => 		'Collecte des établissements d\'un territoire (API Recherche d\'entreprises / Sirene), jeunes entreprises, enrichissement web, conversion en tiers, export XLSX/CSV'),
 	array('number' => '4462778',		'name' => 'relancesetrecurrences',				'description'  => 		'Relances des devis ouverts sans commande ni facture (liste filtrable, e-mail de relance, notes, événements, relance en événement agenda) ; récurrences à venir'),
+	array('number' => '4462779',		'name' => 'supersauvegarde',					'description'  => 		'Supervision centralisée des sauvegardes (Kopia, gobackup) par webhook : tableau de bord, historique, alertes e-mail échec et sauvegarde manquée (remplace kopia 4462748)'),
 	
 	/*AUTRES et ANOMALIES*/
 	array('number' => '580000',			'name' => 'gamme produit',							'description'  => 	'??? NUMERO NON CONFORME, HORS SEGMENT ?'),
