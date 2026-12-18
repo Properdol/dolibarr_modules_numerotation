@@ -215,6 +215,8 @@ $dolibarr_modules_numerotation = array(
 	array('number' => '4462778',		'name' => 'relancesetrecurrences',				'description'  => 		'Relances des devis ouverts sans commande ni facture (liste filtrable, e-mail de relance, notes, événements, relance en événement agenda) ; récurrences à venir'),
 	array('number' => '4462779',		'name' => 'supersauvegarde',					'description'  => 		'Supervision centralisée des sauvegardes (Kopia, gobackup) par webhook : tableau de bord, historique, alertes e-mail échec et sauvegarde manquée (remplace kopia 4462748)'),
 	array('number' => '4462780',		'name' => 'assoca',								'description'  => 		'Suivi des membres du CA et du bureau d\'une association : mandats, rôles, historique, règles de renouvellement'),
+	array('number' => '4462781',		'name' => 'hidefielder',								'description'  => 		'Affichage conditionnel des extrafields (projet, tiers, devis, commandes, factures...) selon la valeur d\'un autre extrafield, règles configurables'),
+	array('number' => '4462782',		'name' => 'contactsync',								'description'  => 		'syncrhonisation des contacts api/cardav'),
 	
 	/*AUTRES et ANOMALIES*/
 	array('number' => '580000',			'name' => 'gamme produit',							'description'  => 	'??? NUMERO NON CONFORME, HORS SEGMENT ?'),
